@@ -59,7 +59,7 @@ msgstr "în timpul parsing inițializării Perl"
 
 #: plperl.c:793
 msgid "while running Perl initialization"
-msgstr "în timpul rulării intializării Perl"
+msgstr "în timpul rulării inițializării Perl"
 
 #: plperl.c:897
 msgid "while executing PLC_TRUSTED"

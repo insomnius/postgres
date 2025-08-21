@@ -3568,7 +3568,7 @@ msgstr "ukuran internal %d tidak valid unutk tipe passed-by-value"
 #: catalog/pg_type.c:300 catalog/pg_type.c:306
 #, c-format
 msgid "alignment \"%c\" is invalid for variable-length type"
-msgstr "alignement « %c » tidak valid untuk tipe 'variable-lenght'"
+msgstr "alignment « %c » tidak valid untuk tipe 'variable-length'"
 
 #: catalog/pg_type.c:314
 #, c-format
